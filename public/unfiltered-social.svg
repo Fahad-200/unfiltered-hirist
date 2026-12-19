@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#292931"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#16161c"/>
+      <stop offset="1" stop-color="#070709"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#070709"/>
+  <rect width="1200" height="630" fill="url(#fade)"/>
+  <rect width="1200" height="630" fill="url(#dots)"/>
+  <path d="M915 0h285v630H915z" fill="#0f0f13" opacity=".65"/>
+  <g transform="translate(72 60)">
+    <rect width="48" height="48" rx="8" fill="#ff4d2e"/>
+    <path d="M11 11h8v17l5 4 5-4V11h8v21L24 42 11 32z" fill="#070709"/>
+    <text x="65" y="32" fill="#f5f2ea" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="5">UNFILTERED</text>
+  </g>
+  <g font-family="Arial, sans-serif">
+    <text x="72" y="204" fill="#ff4d2e" font-size="17" font-weight="700" letter-spacing="4">HIRIST JOB INTELLIGENCE</text>
+    <text x="68" y="295" fill="#f5f2ea" font-size="74" font-weight="700" letter-spacing="-3">What the job post</text>
+    <text x="68" y="379" fill="#f5f2ea" font-size="74" font-weight="700" letter-spacing="-3">won&apos;t tell you.</text>
+    <text x="72" y="447" fill="#aaa8b2" font-size="25">Application outcomes, pay, skills and career paths.</text>
+  </g>
+  <path d="M72 514h1056" stroke="#33333d" stroke-width="1"/>
+  <g fill="#aaa8b2" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">
+    <text x="72" y="558">01  GHOST RATE</text>
+    <text x="320" y="558">02  SALARY</text>
+    <text x="536" y="558">03  SKILLS</text>
+    <text x="748" y="558">04  CAREER PATHS</text>
+  </g>
+  <g transform="translate(950 82)" opacity=".9">
+    <rect x="0" y="0" width="170" height="170" rx="26" fill="#ff4d2e"/>
+    <path d="M39 39h30v60l16 13 16-13V39h30v72L85 146 39 111z" fill="#070709"/>
+  </g>
+</svg>
