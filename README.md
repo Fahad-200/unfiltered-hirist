@@ -171,6 +171,8 @@ For a production build, run `npm run start` after `npm run build`. Configure the
 
 ## Demo walkthrough
 
+For a timed script, rehearsal checklist and 52 project questions with answers, see the [presentation guide](docs/PRESENTATION_GUIDE.md).
+
 1. Search for **React** and open a listing.
 2. Review the application, salary, skills and career-path cards.
 3. Open a listing with a hidden salary to see the available applicant context.
